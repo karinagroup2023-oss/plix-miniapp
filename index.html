@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plix — Открыть в Telegram</title>
+
+  <!-- Open Graph для красивого превью при шеринге -->
+  <meta property="og:title" content="Plix — Маркетплейс стройматериалов в Telegram">
+  <meta property="og:description" content="Найдите поставщиков строительных материалов прямо в Telegram. Без скачивания приложений.">
+  <meta property="og:type" content="website">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f1117;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1a1d27;
+      border-radius: 24px;
+      padding: 48px 40px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      border: 1px solid #2a2d3a;
+    }
+
+    .logo {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      color: #ffffff;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+
+    .tagline {
+      color: #8b8fa8;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 32px;
+    }
+
+    .btn-telegram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: #2AABEE;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      padding: 16px 28px;
+      border-radius: 14px;
+      transition: background 0.2s, transform 0.1s;
+      margin-bottom: 12px;
+    }
+
+    .btn-telegram:hover {
+      background: #1a9bde;
+    }
+
+    .btn-telegram:active {
+      transform: scale(0.97);
+    }
+
+    .btn-telegram svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .hint {
+      color: #5a5e73;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #2a2d3a;
+      margin: 28px 0;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      gap: 8px;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat-value {
+      color: #b8973a;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .stat-label {
+      color: #5a5e73;
+      font-size: 11px;
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    .promo-block {
+      background: #12151f;
+      border: 1px solid #2a2d3a;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .promo-label {
+      color: #5a5e73;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+
+    .promo-code {
+      color: #b8973a;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .promo-copy {
+      background: #2a2d3a;
+      border: none;
+      color: #8b8fa8;
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .promo-copy:hover { background: #3a3d4a; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">🏗️</div>
+    <h1>Plix.kz</h1>
+    <p class="tagline">Маркетплейс строительных материалов<br>прямо в Telegram — без скачивания</p>
+
+    <a class="btn-telegram" href="https://t.me/plixkz_bot" onclick="handleOpen()" id="openBtn">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.941z"/>
+      </svg>
+      Открыть в Telegram
+    </a>
+
+    <p class="hint">Нажмите Menu → Plix внутри бота</p>
+
+    <hr class="divider">
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-value">8M+</div>
+        <div class="stat-label">Пользователей Telegram в KZ</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">3×</div>
+        <div class="stat-label">Конверсия vs Email</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value">0</div>
+        <div class="stat-label">Дней на скачивание</div>
+      </div>
+    </div>
+
+    <div class="promo-block">
+      <div>
+        <div class="promo-label">Промокод · 10 дней бесплатно</div>
+        <div class="promo-code" id="promoCode">PLIXTEST</div>
+      </div>
+      <button class="promo-copy" onclick="copyPromo()">Скопировать</button>
+    </div>
+  </div>
+
+  <script>
+    function handleOpen() {
+      // На мобильных пробуем открыть нативное приложение Telegram
+      var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      if (isMobile) {
+        var btn = document.getElementById('openBtn');
+        btn.href = 'tg://resolve?domain=plixkz_bot';
+        setTimeout(function() {
+          btn.href = 'https://t.me/plixkz_bot';
+        }, 300);
+      }
+    }
+
+    function copyPromo() {
+      navigator.clipboard.writeText('PLIXTEST').then(function() {
+        var btn = document.querySelector('.promo-copy');
+        btn.textContent = 'Скопировано!';
+        btn.style.background = '#1a4a2a';
+        btn.style.color = '#4ade80';
+        setTimeout(function() {
+          btn.textContent = 'Скопировать';
+          btn.style.background = '';
+          btn.style.color = '';
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
